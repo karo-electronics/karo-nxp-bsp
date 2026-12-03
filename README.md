@@ -25,7 +25,7 @@ For documentation see our Yocto Guide: https://karo-electronics.github.io/docs/s
 
 ## License
 
-The bsp setup's metadata is released under the MIT license, see the LICENSE
+The bsp setup's metadata is released under the BSD-3-Clause license, see the LICENSE
 file.
 
 ---
